@@ -17,7 +17,7 @@
 ### Ryoji, Tear, Dropout, Switch
 - Minor cosmetic UI updates.
 - Licencing system update.
-- (no changes to audio processing engines)
+- (no changes to audio engines)
 
 ---
 
