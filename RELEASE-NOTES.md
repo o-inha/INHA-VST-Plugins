@@ -14,7 +14,7 @@
 - Removal of meaningless values from parameters.
 - New factory presets.
 
-## Ryoji, Tear, Dropout, Switch
+### Ryoji, Tear, Dropout, Switch
 - Minor cosmetic UI updates.
 - Licencing system update.
 - (no changes to audio processing engines)
