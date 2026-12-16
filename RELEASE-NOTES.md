@@ -1,11 +1,38 @@
 # RELEASE NOTES
 
-## 2026-11-20
+## 2026-12-15
 
+### INHA Fragile v2.0.26
+- Released.
+  > ...in FXMAS GIFT bundle.
+
+### INHA Stutter v2.2.4
+- Renamed to Stutter² due to not being backward-compatible with previous versions.
+  > I _really_ do not like clutter in my plugins, including legacy parameters (or entire engines) for backward-compatibility.
+- Grain size control changed from range-knob to toggleable grid.
+- Lo/mid/hi range selection to transient detection.
+- Removal of meaningless values from parameters.
+- New factory presets.
+
+## Ryoji, Tear, Dropout, Switch
+- Minor cosmetic UI updates.
+- Licencing system update.
+- (no changes to audio processing engines)
+
+---
+
+### 2026 / Previous:
+
+<details>
+<summary>2026-11-20</summary>
+  
 ### INHA Stutter v2.0.8
 - Further accuracy improvements
+- 
+</details>
 
-## 2026-11-06
+<details>
+<summary>2026-11-06</summary>
 
 ### INHA Tear v1.4.10
 - New cleaner layout / UI.
@@ -25,10 +52,8 @@
 
 ### INHA Ryoji v1.4.1
 - Audification improvements (phase rotation, crazy-peak reduction, etc.)
-
----
-
-### 2026 / Previous:
+  
+</details>
 
 <details>
 <summary>2026-10-20</summary>
@@ -53,6 +78,7 @@
 - Small visual/UI bugfixes.
 - Change DRAG EXPORTS locations in plugin settings.
   > Global and project-specific save location. All DAWs don't expose a *project location*; in these DAWs the second location will be plugin instance-specific.
+  > 
 </details>
 
 <details>
@@ -75,6 +101,7 @@
   - WMV
   - 3GP
 - Bugfix: Drag & drop didn't work correctly when plugin was in FL Studio's Channel Rack. Issue is fixed.
+  
 </details>
 
 <details>
@@ -96,4 +123,5 @@
 ### INHA Dropout v1.0.3
 - SYNC and SYNC / T (toggle triplet divisions) added.
   > synchronizes plugin to DAW tempo.
+
 </details>
