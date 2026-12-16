@@ -8,7 +8,7 @@
 
 ### INHA Stutter v2.2.4
 - Renamed to Stutter² due to not being backward-compatible with previous versions.
-  > I _really_ do not like clutter in my plugins, including legacy parameters (or entire engines) for backward-compatibility. v2.2.4 is unable to handle version <=2.0.8 presets/saved states correctly, so >=2.2.4 will appear in DAW as _INHA Stutter 2_.
+  > I _really_ do not like clutter in my plugins, including legacy parameters (or entire engines) for backward-compatibility. v2.2.4 is unable to handle version <=2.0.8 presets/saved states correctly, so >=2.2.4 will appear in DAW as _INHA Stutter 2_. The earlier _INHA Stutter_ will continue to work normally in all projects.
 - Grain size control changed from range-knob to toggleable grid.
 - Lo/mid/hi range selection to transient detection.
 - Removal of meaningless values from parameters.
