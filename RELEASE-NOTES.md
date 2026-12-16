@@ -21,7 +21,7 @@
 
 ---
 
-### 2026 / Previous:
+### Earlier in 2026:
 
 <details>
 <summary>2026-11-20</summary>
