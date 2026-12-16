@@ -3,7 +3,7 @@
 ## 2026-12-15
 
 ### INHA Fragile v2.0.26
-- Released.
+- First release.
   > ...in FXMAS GIFT bundle.
 
 ### INHA Stutter v2.2.4
