@@ -11,7 +11,7 @@
   > v2.2.4 is unable to handle version <=2.0.8 presets/saved states correctly, so >=2.2.4 will appear in DAW as _INHA Stutter 2_. The earlier _INHA Stutter_ will continue to work normally in all projects.
 - Grain size control changed from range-knob to toggleable grid.
 - Lo/mid/hi range selection to transient detection.
-- Removal of meaningless values from parameters.
+- Removal of marginal real-world use values from parameter value pools.
 - New factory presets.
 
 ### Ryoji, Tear, Dropout, Switch
